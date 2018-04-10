@@ -4,7 +4,7 @@ SSF(Simple-Swoole-Framework)是一个基于swoole引擎搭建的PHP轻量级框�
 
 ### 作者
 李俊杰（Dean.Lee），毕业于解放军信息工程大学
-> 邮箱：ljj7410@sina.com
+> 邮箱：dean7410@163.com
 
 ### 声明
 SSF由作者独立研发，版权归属个人，与任何组织无关。未经作者授权，谢绝任何人或组织借用SSF进行商业行为。
